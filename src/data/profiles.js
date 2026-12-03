@@ -27,6 +27,14 @@ export const projectTypes = ["AI/ML", "Android", "iOS", "Flutter", "KMP", "Backe
 
 export const projects = [
   {
+    title: "Investor Intelligence Platform",
+    company: "Financial Document RAG on Azure",
+    desc: "Processes annual reports (Apple, Microsoft, Tesla): PDFs are converted to markdown, semantically chunked and indexed in Azure AI Search. Azure OpenAI extracts structured KPIs (revenue, net income and more) into PostgreSQL for a dashboard, and a RAG chatbot answers questions with company and year filters. Containerized FastAPI service deployed to AKS through a GitHub Actions pipeline",
+    tech: ["FastAPI", "Azure OpenAI", "Azure AI Search", "LangChain", "PostgreSQL", "PyMuPDF4LLM", "Docker", "AKS"],
+    link: "https://github.com/mhassan111/Investor-Intelligence",
+    type: "AI/ML",
+  },
+  {
     title: "CuraMind AI",
     company: "Medical RAG Assistant",
     desc: "Educational medical assistant using a LangGraph retrieve → route → web-fallback → answer flow over a Pinecone knowledge base built from a medical encyclopedia, with image observations, Whisper speech input and TTS output. Not a diagnostic tool",
@@ -185,8 +193,8 @@ export const skillGroups = {
     category: "AI / ML Engineering (Python, 1+ year)",
     tags: [
       "Agentic Applications", "AI Chatbots", "RAG", "MCP Integration", "LangGraph", "LangChain",
-      "Pinecone", "FAISS", "Prompt Engineering", "FastAPI", "Streamlit",
-      "Whisper / TTS", "Docker & Kubernetes (EKS)", "AI-assisted Dev (Cursor, Claude Code)",
+      "Pinecone", "Azure OpenAI", "Azure AI Search", "FAISS", "Prompt Engineering", "FastAPI", "Streamlit",
+      "Whisper / TTS", "Docker & Kubernetes (EKS / AKS)", "AI-assisted Dev (Cursor, Claude Code)",
     ],
   },
 };
@@ -415,9 +423,9 @@ export const profiles = {
     headline: "AI/ML Engineer (Python)",
     subtitle: "Building agentic applications, AI chatbots and RAG pipelines with LangGraph, Pinecone and FastAPI — backed by 10+ years of shipping production software",
     pills: ["1+ year AI/ML (Python)", "LLM Agents & RAG", "MCP Integration", "LangGraph · Pinecone · FastAPI"],
-    stats: [stat("AI/ML Experience", "1+ yr", "blue"), stat("AI Projects on GitHub", "4", "emerald"), stat("Software Experience", "10+ yrs", "emerald")],
+    stats: [stat("AI/ML Experience", "1+ yr", "blue"), stat("AI Projects on GitHub", "5", "emerald"), stat("Software Experience", "10+ yrs", "emerald")],
     skillOrder: ["ai", "languages", "backend", "architecture", "mobile"],
-    featured: ["CuraMind AI", "Cold-Chain Logistics AI Assistant", "TripMate AI", "Aero Nexus AI"],
+    featured: ["Investor Intelligence Platform", "CuraMind AI", "Cold-Chain Logistics AI Assistant", "TripMate AI", "Aero Nexus AI"],
     showKmpShowcase: false,
     contactBlurb: "Available for AI/ML engineering roles and contracts. Let's discuss how I can help you build reliable LLM-powered products.",
   },
